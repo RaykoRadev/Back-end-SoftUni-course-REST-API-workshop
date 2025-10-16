@@ -5,7 +5,13 @@ import error from "../utils/errorHandler.js";
 const furnitureConstroller = Router();
 
 furnitureConstroller.get("/", async (req, res) => {
-    res.status(200).json([]);
+    try {
+        const items = await furnitureService.getAll();
+
+        res.status(200).json(items);
+    } catch (err) {
+        res.status(400).json({ message: error(err) });
+    }
 });
 
 furnitureConstroller.post("/", async (req, res) => {
