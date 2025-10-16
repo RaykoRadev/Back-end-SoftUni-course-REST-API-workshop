@@ -47,7 +47,7 @@
 -   [x] Add owner relation to furniture model
 -   [x] Edit furniture endpoint
 -   [x] Delete furniture endpoint
--   [ ] Filter furniture by userId
+-   [x] Filter furniture by userId
 
 ## Error handling
 
@@ -56,7 +56,7 @@
 
 ## Bonus
 
--   [ ] Use env variables `npm i dotenv`
+-   [x] Use env variables `npm i dotenv`
 -   [ ] Build with vite
 -   [ ] Refactor services
 -   [ ] Invalidate token

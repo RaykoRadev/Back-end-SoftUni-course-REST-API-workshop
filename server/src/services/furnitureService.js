@@ -5,8 +5,8 @@ export default {
         return Furniture.create(data);
     },
 
-    getAll() {
-        return Furniture.find().select({
+    getAll(filter) {
+        return Furniture.find(filter).select({
             img: true,
             description: true,
             price: true,
@@ -21,7 +21,7 @@ export default {
         return Furniture.findByIdAndUpdate(id, data, { runValidators: true });
     },
 
-    delete(userId, itemId) {
+    delete(itemId, userId) {
         // return Furniture.findByIdAndDelete(itemId)
         return Furniture.deleteOne({ _ownerId: userId, _id: itemId });
     },

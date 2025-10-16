@@ -32,15 +32,10 @@ const furnitureSchema = new Schema({
     },
     img: {
         type: String,
-        required: [true, "Furniture url is reqiured!"],
+        required: [true, "Furniture image url is reqiured!"],
     },
     material: {
         type: String,
-        required: false,
-        minLength: [
-            4,
-            "Furniture material has to be at least 4 characters long!",
-        ],
     },
     _ownerId: { type: Types.ObjectId, ref: "User" },
 });
