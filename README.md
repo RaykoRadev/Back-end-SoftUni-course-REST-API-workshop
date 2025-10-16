@@ -9,8 +9,8 @@
 
 ## Startup Client
 
--   [ ] Install vite (local development server) `npm i -D vite`
--   [ ] Setup vite
+-   [x] Install vite (local development server) `npm i -D vite`
+-   [x] Setup vite
 
 ## Setup REST API
 
