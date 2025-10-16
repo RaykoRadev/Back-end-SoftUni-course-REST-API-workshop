@@ -1,7 +1,10 @@
 import User from "../model/User.js";
+import bcrypt from "bcrypt";
 
 export default {
     async register(userData) {
-        return User.create(userData);
+        const hashedPassword = bcrypt.hash(userData.password, 12);
+
+        return User.create({ ...userData, password: hashedPassword });
     },
 };

@@ -1,11 +1,17 @@
 import { Router } from "express";
+import userService from "../services/userService.js";
 
 const userController = Router();
 
-userController.post("/register", (res, req) => {});
+userController.post("/register", async (req, res) => {
+    const userData = req.body;
+    const user = await userService.register(userData);
 
-userController.post("/login", (res, req) => {});
+    res.status(201).json({});
+});
 
-userController.get("/logout", (res, req) => {});
+userController.post("/login", (req, res) => {});
+
+userController.get("/logout", (req, res) => {});
 
 export default userController;
