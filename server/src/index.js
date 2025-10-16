@@ -5,7 +5,7 @@ import mongoose from "mongoose";
 import routes from "./routers.js";
 
 const app = express();
-const url = "http://localhost27017";
+const url = "mongodb://localhost:27017";
 
 try {
     mongoose.connect(url, { dbName: "rest-api-workshop" });
