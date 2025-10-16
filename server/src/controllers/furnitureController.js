@@ -10,9 +10,9 @@ furnitureConstroller.get("/", async (req, res) => {
 
 furnitureConstroller.post("/", async (req, res) => {
     const data = req.body;
-
+    const _ownerId = req.user._id;
     try {
-        const item = furnitureService.create(data);
+        const item = furnitureService.create({ ...data, _ownerId });
 
         res.status(201).json(item);
     } catch (err) {

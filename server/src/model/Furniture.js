@@ -1,5 +1,4 @@
 import { Schema, Types, model } from "mongoose";
-import User from "./User.js";
 
 const furnitureSchema = new Schema({
     make: {
@@ -37,7 +36,7 @@ const furnitureSchema = new Schema({
             "Furniture material has to be at least 4 characters long!",
         ],
     },
-    _ownerId: { type: Types.ObjectId, ref: User },
+    _ownerId: { type: Types.ObjectId, ref: "User" },
 });
 
 const Furniture = model("Furniture", furnitureSchema);

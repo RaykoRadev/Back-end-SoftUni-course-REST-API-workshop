@@ -44,7 +44,7 @@
 -   [x] Get all furnitures
 -   [ ] Select only needed information for catalog
 -   [ ] Create details endpoint
--   [ ] Add owner relation to furniture model
+-   [x] Add owner relation to furniture model
 -   [ ] Edit furniture endpoint
 -   [ ] Delete furniture endpoint
 -   [ ] Filter furniture by userId
