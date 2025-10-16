@@ -34,14 +34,14 @@
 -   [x] Generate and return token `npm i jsonwebtoken`
 -   [x] Auto login after register
 -   [x] Create logout
--   [ ] Add auth middleware
+-   [x] Add auth middleware
 
 ## Furniture Endpoints
 
 -   [x] Add furniture model
 -   [x] Add furniture service
 -   [x] Create furniture endpoint
--   [ ] Get all furnitures
+-   [x] Get all furnitures
 -   [ ] Select only needed information for catalog
 -   [ ] Create details endpoint
 -   [ ] Add owner relation to furniture model
