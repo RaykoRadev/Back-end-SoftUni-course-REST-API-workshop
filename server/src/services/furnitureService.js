@@ -16,4 +16,8 @@ export default {
     getOne(id) {
         return Furniture.findById(id);
     },
+
+    edit(id, data) {
+        return Furniture.findByIdAndUpdate(id, data, { runValidators: true });
+    },
 };
