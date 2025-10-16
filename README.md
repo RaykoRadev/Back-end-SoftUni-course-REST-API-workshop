@@ -24,7 +24,7 @@
 -   [x] Create user controller
 -   [x] Add json parser
 -   [x] Add register endpoint
--   [ ] Add and config database `npm i mongoose`
+-   [x] Add and config database `npm i mongoose`
 -   [ ] Add user model
 -   [ ] Add user service with register method
 -   [ ] Install bcrypt

@@ -1,8 +1,18 @@
 import express from "express";
 import cors from "cors";
+import mongoose from "mongoose";
+
 import routes from "./routers.js";
 
 const app = express();
+const url = "http://localhost27017";
+
+try {
+    mongoose.connect(url, { dbName: "rest-api-workshop" });
+    console.log("Succssesfully connected to the DB!");
+} catch (err) {
+    console.log("Could not connect to the DB!");
+}
 
 app.use(cors());
 
