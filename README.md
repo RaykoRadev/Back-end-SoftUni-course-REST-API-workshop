@@ -14,7 +14,7 @@
 
 ## Setup REST API
 
--   [ ] Initialize project and add .gitignore
+-   [x] Initialize project and add .gitignore
 -   [ ] Install and setup express `npm i express`
 -   [ ] Add cors
 -   [ ] Add furniture controller
