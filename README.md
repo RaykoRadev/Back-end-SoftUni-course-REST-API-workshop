@@ -33,7 +33,7 @@
 -   [ ] Verify login credentials
 -   [ ] Generate and return token `npm i jsonwebtoken`
 -   [ ] Auto login after register
--   [ ] Create logout
+-   [x] Create logout
 -   [ ] Add auth middleware
 
 ## Furniture Endpoints
