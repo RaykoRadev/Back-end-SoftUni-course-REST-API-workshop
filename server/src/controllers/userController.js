@@ -10,7 +10,12 @@ userController.post("/register", async (req, res) => {
     res.status(201).json({});
 });
 
-userController.post("/login", (req, res) => {});
+userController.post("/login", async (req, res) => {
+    const userData = req.body;
+    const result = await userService.login(userData);
+
+    res.json(result);
+});
 
 userController.get("/logout", (req, res) => {
     res.status(204).json({ ok: true });
