@@ -42,7 +42,7 @@
 -   [x] Add furniture service
 -   [x] Create furniture endpoint
 -   [x] Get all furnitures
--   [ ] Select only needed information for catalog
+-   [x] Select only needed information for catalog
 -   [ ] Create details endpoint
 -   [x] Add owner relation to furniture model
 -   [ ] Edit furniture endpoint
