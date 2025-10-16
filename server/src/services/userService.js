@@ -1,12 +1,26 @@
 import User from "../model/User.js";
 import bcrypt from "bcrypt";
-import jwt from "jsonwebtoken";
+import generateToken from "../utils/generateToken.js";
 
 export default {
     async register(userData) {
-        const hashedPassword = await bcrypt.hash(userData.password, 12);
+        try {
+            const hashedPassword = await bcrypt.hash(userData.password, 12);
 
-        return User.create({ ...userData, password: hashedPassword });
+            const user = await User.create({
+                ...userData,
+                password: hashedPassword,
+            });
+
+            return {
+                email: user.email,
+                accessToken: generateToken(user),
+                _id: user.id,
+            };
+        } catch (err) {
+            console.log(err.message);
+            res.status(400).json({ error: err.message });
+        }
     },
 
     async login(userData) {
@@ -26,14 +40,11 @@ export default {
                 throw new Error("Invalid user or password!");
             }
 
-            const payload = {
+            return {
                 email: user.email,
+                accessToken: generateToken(user),
                 _id: user.id,
             };
-
-            const token = jwt.sign(payload, process.env.JWT_SECRET);
-
-            return { email: user.email, accessToken: token, _id: user.id };
         } catch (err) {
             console.log(err.message);
             res.status(400).json({ error: err.message });
