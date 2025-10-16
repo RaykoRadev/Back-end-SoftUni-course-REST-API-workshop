@@ -6,6 +6,8 @@ const app = express();
 
 app.use(cors());
 
+app.use(express.json());
+
 app.use(routes);
 
 app.listen(3030, () => console.log("Server is listening on port 3030..."));
