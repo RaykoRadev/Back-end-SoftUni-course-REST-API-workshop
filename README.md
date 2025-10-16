@@ -39,8 +39,8 @@
 ## Furniture Endpoints
 
 -   [x] Add furniture model
--   [ ] Add furniture service
--   [ ] Create furniture endpoint
+-   [x] Add furniture service
+-   [x] Create furniture endpoint
 -   [ ] Get all furnitures
 -   [ ] Select only needed information for catalog
 -   [ ] Create details endpoint
