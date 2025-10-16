@@ -1,6 +1,6 @@
 import jwt from "jsonwebtoken";
 
-import error from "../utils/errorHandler.js";
+import { error } from "../utils/errorHandler.js";
 
 export default function authMiddleware(req, res, next) {
     const token = req.header("X-Authorization");

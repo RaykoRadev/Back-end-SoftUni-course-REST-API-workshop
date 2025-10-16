@@ -20,4 +20,9 @@ export default {
     edit(id, data) {
         return Furniture.findByIdAndUpdate(id, data, { runValidators: true });
     },
+
+    delete(userId, itemId) {
+        // return Furniture.findByIdAndDelete(itemId)
+        return Furniture.deleteOne({ _ownerId: userId, _id: itemId });
+    },
 };

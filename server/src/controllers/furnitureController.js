@@ -1,6 +1,7 @@
 import { Router } from "express";
 import furnitureService from "../services/furnitureService.js";
-import error from "../utils/errorHandler.js";
+import { error } from "../utils/errorHandler.js";
+// import error from "../utils/errorHandler.js";
 
 const furnitureConstroller = Router();
 
@@ -45,6 +46,19 @@ furnitureConstroller.put("/:itemId", async (req, res) => {
         const item = await furnitureService.edit(itemId, itemData);
 
         res.status(200).json(item);
+    } catch (err) {
+        res.status(400).json({ message: error(err) });
+    }
+});
+
+furnitureConstroller.delete("/:itemId", async (req, res) => {
+    const itemId = req.params.itemId;
+    const userId = req.user._id;
+
+    try {
+        const item = await furnitureService.delete(userId, itemId);
+
+        res.status(204).json(item);
     } catch (err) {
         res.status(400).json({ message: error(err) });
     }

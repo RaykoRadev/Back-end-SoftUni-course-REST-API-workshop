@@ -1,6 +1,6 @@
 import { Router } from "express";
 import userService from "../services/userService.js";
-import error from "../utils/errorHandler.js";
+import { error } from "../utils/errorHandler.js";
 
 const userController = Router();
 
