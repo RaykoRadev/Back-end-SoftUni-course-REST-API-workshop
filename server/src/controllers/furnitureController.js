@@ -26,4 +26,16 @@ furnitureConstroller.post("/", async (req, res) => {
     }
 });
 
+furnitureConstroller.get("/:itemId", async (req, res) => {
+    const itemId = req.params.itemId;
+
+    try {
+        const item = await furnitureService.getOne(itemId);
+
+        res.status(200).json(item);
+    } catch (err) {
+        res.status(400).json({ message: error(err) });
+    }
+});
+
 export default furnitureConstroller;

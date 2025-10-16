@@ -12,4 +12,8 @@ export default {
             price: true,
         });
     },
+
+    getOne(id) {
+        return Furniture.findById(id);
+    },
 };

@@ -19,10 +19,16 @@ const furnitureSchema = new Schema({
             "Furniture description has to be at least 10 characters long!",
         ],
     },
+    year: {
+        type: Number,
+        required: [true, "Furniture year is reqiured!"],
+        min: [1950, "Furniture year has to be after 1950!"],
+        max: [2025, "Furniture year can not be unexisting!"],
+    },
     price: {
         type: Number,
         required: [true, "Furniture price is reqiured!"],
-        minh: [0, "Furniture price has to be positive digit!"],
+        min: [0, "Furniture price has to be positive digit!"],
     },
     img: {
         type: String,
